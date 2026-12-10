@@ -18,7 +18,7 @@ window.PORTFOLIO_CONFIG = {
   powerbiUrl: "",
   // Add your own portrait file in assets/ and update this path.
   portraitUrl: "assets/Diaz-crop.png",
-  resumeUrl: "assets/Diaz-Jubairy-CV.pdf",
+  resumeUrl: "assets/Diaz_Jubairy_Data_Analyst_CV.pdf",
   roleVariants: [
     "Business Intelligence",
     "Data Analytics & Storytelling",
