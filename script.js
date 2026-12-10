@@ -233,7 +233,8 @@
 
     const socialLinks = [
       { label: "LinkedIn", url: config.linkedinUrl },
-      { label: "GitHub", url: config.githubUrl }
+      { label: "GitHub", url: config.githubUrl },
+      { label: "Download CV", url: config.resumeUrl }
     ].filter((item) => item.url);
 
     const heroSocials = document.getElementById("hero-socials");
